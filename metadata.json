@@ -1,0 +1,5 @@
+{
+  "name": "AI Trading Analyst",
+  "description": "An intelligent trading assistant that analyzes chart images using Gemini 3.0 Pro to provide actionable trading setups including entry, stop-loss, and take-profit levels.",
+  "requestFramePermissions": []
+}
